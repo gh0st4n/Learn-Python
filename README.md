@@ -2,6 +2,8 @@
 
 Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isinya ringkas, cocok buat bahan contekan cepat atau latihan harian.
 
+Urutan materi di repo ini mengikuti roadmap Python dari [roadmap.sh/python](https://roadmap.sh/python).
+
 ## Daftar Materi
 
 * **[Basic](./00Basic)**
@@ -12,6 +14,8 @@ Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isiny
     * [CODE](./00Basic/02variable.py) — Contoh kode variabel.
   * [Operator](./00Basic/03operator.md) — Aritmetika, assignment, perbandingan, logika, identitas, keanggotaan, bitwise.
     * [CODE](./00Basic/03operator.py) — Contoh kode operator.
+  * [Matrix Multiplication `@`](./00Basic/04_@.md) — Operator `@` untuk perkalian matriks.
+    * [CODE](./00Basic/04_a.py) — Contoh kode operator `@`.
 
 ## 🚀 Cara Jalanin
 
