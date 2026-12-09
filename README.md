@@ -8,6 +8,8 @@ Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isiny
   * [INTRODUCTION](./00Basic/00INTRO.md) — Pengenalan Python.
   * [Basic Syntax](./00Basic/01syntax.md) — Dasar-dasar Python.
     * [CODE](./00Basic/01syntax.py) — Contoh kode Python.
+  * [Variable](./00Basic/02variable.md) — Variabel dan penamaannya.
+    * [CODE](./00Basic/02variable.py) — Contoh kode variabel.
 
 ## 🚀 Cara Jalanin
 
@@ -22,7 +24,7 @@ Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isiny
    ```
 3. **Jalanin file kodenya:**
    ```bash
-   python3 00Basic/nama_file.py
+   python3 folder/nama_file.py
    ```
 
 ## 💻 Environment
