@@ -10,6 +10,8 @@ Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isiny
     * [CODE](./00Basic/01syntax.py) — Contoh kode Python.
   * [Variable](./00Basic/02variable.md) — Variabel dan penamaannya.
     * [CODE](./00Basic/02variable.py) — Contoh kode variabel.
+  * [Operator](./00Basic/03operator.md) — Aritmetika, assignment, perbandingan, logika, identitas, keanggotaan, bitwise.
+    * [CODE](./00Basic/03operator.py) — Contoh kode operator.
 
 ## 🚀 Cara Jalanin
 
