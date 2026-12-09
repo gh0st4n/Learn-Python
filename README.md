@@ -1,25 +1,36 @@
-# Learn
-**Belajar Python**
-Python adalah bahasa pemrograman tingkat tinggi yang populer, mudah dipelajari, dan serbaguna (general-purpose).
+# Learn Python
 
-* [LearnPythonORG Code](./LearnPython.ORG/)
-* [Arfy Slowly](./Arfy-Slowy/)
+Catatan santai dan kumpulan kode buat belajar dasar-dasar Python dari nol. Isinya ringkas, cocok buat bahan contekan cepat atau latihan harian.
 
-## Sumber Belajar
-* Learn Python : [Link](https://www.learnpython.org/)
-* Arfy Sloly : [Link](https://youtube.com/playlist?list=PLCinWjGoPhnsfwti5vClQuKjt-BbFLsFM&si=KKLHQLq6ssyXqXir)
+## Daftar Materi
 
-## Website
-Hasil Belajar : https://T4n-Labs.github.io/learn
+* **[Basic](./00Basic)**
+  * [INTRODUCTION](./00Basic/00INTRO.md) — Pengenalan Python.
+  * [Basic Syntax](./00Basic/01syntax.md) — Dasar-dasar Python.
+    * [CODE](./00Basic/01syntax.py) — Contoh kode Python.
 
-##### INFORMASI
-- Gw Menggunakan T4n OS(Based on Void Linux)
-  * T4n OS : https://T4n-Labs.github.io/t4n-os
+## 🚀 Cara Jalanin
+
+1. **Pastikan Python udah ke-install:**
+   ```bash
+   python3 --version
+   ```
+2. **Clone repo ini:**
+   ```bash
+   git clone https://github.com/gh0st4n/Learn-Python
+   cd Learn-Python
+   ```
+3. **Jalanin file kodenya:**
+   ```bash
+   python3 00Basic/nama_file.py
+   ```
+
+## 💻 Environment
+
+* **OS:** [T4n OS](https://t4nos.t4nlabs.web.id) (Based on Void Linux)
 
 ---
 
 <div align="center">
-
-    [@Gh0sT4n](https://gh0st4n.github.io/site)
-
+    <a href="https://gh0st4n.my.id">@Gh0sT4n</a>
 </div>
