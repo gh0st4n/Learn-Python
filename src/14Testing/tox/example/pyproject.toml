@@ -1,0 +1,11 @@
+[tool.tox]
+envlist = ["py310", "py311", "py312"]
+package = "skip"
+
+[tool.tox.env_run_base]
+deps = ["pytest"]
+commands = [["pytest", "-q"]]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+addopts = "-q"

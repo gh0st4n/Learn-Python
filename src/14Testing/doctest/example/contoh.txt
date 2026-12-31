@@ -1,0 +1,11 @@
+Contoh interaktif Python:
+
+>>> 2 + 3
+5
+>>> "halo".upper()
+'HALO'
+>>> [x * 2 for x in range(3)]
+[0, 2, 4]
+>>> import math
+>>> round(math.pi, 2)
+3.14

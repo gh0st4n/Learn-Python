@@ -1,0 +1,114 @@
+# Contoh lengkap pyproject.toml
+# Materi: src/04CommonPackages/Configuration/pyproject.md
+#
+# File ini bisa dibaca oleh:
+#   - pip / uv / PDM / Poetry (versi modern)
+#   - ruff, pytest, mypy, coverage
+
+# ---------------------------------------------------------
+# Alat build: menghasilkan wheel (.whl) dan source (.tar.gz)
+# ---------------------------------------------------------
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# ---------------------------------------------------------
+# Metadata proyek (PEP 621)
+# ---------------------------------------------------------
+[project]
+name = "alat-nilai"
+version = "1.0.0"
+description = "Alat hitung nilai siswa dengan tampilan terminal"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Gh0sT4n"},
+]
+keywords = ["nilai", "sekolah", "cli", "latihan"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+# Dependensi utama yang selalu ikut terpasang
+dependencies = [
+    "rich>=13.0",
+]
+
+# ---------------------------------------------------------
+# Dependensi opsional: dipasang hanya jika diminta
+#   pip install -e ".[dev]"
+#   pip install -e ".[dev,web]"
+# ---------------------------------------------------------
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "mypy>=1.10",
+]
+web = [
+    "flask>=3.0",
+]
+docs = [
+    "sphinx>=7.0",
+]
+
+# ---------------------------------------------------------
+# Perintah CLI: dibuat otomatis saat package dipasang
+#   alat-nilai -> alat_nilai.cli:main
+# ---------------------------------------------------------
+[project.scripts]
+alat-nilai = "alat_nilai.cli:main"
+
+# ---------------------------------------------------------
+# Grup dependensi untuk pengembangan (PEP 735)
+# ---------------------------------------------------------
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+test = [
+    "coverage>=7.0",
+]
+
+# ---------------------------------------------------------
+# Pengaturan alat: ruff (linter + formatter)
+# ---------------------------------------------------------
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [".venv", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+# ---------------------------------------------------------
+# Pengaturan alat: pytest
+# ---------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+# ---------------------------------------------------------
+# Pengaturan alat: mypy (type checker)
+# ---------------------------------------------------------
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true
+
+# ---------------------------------------------------------
+# Pengaturan alat: coverage
+# ---------------------------------------------------------
+[tool.coverage.run]
+source = ["src"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true

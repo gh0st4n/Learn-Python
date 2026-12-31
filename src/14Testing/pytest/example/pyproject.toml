@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["."]
+addopts = "-q"
+markers = [
+    "slow: test yang lambat",
+    "smoke: test asap",
+]
