@@ -4,7 +4,7 @@
 
 Sebagian besar pekerjaan file memakai `with open(...) as f:` agar file tertutup otomatis. Untuk data terstruktur, ada modul `json` dan `csv`. Untuk mengelola path, ada `pathlib`.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [FileHandling.py](./FileHandling.py). Daftar isi ada di [INDEX.md](./INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [FileHandling.py](./FileHandling.py). Daftar isi ada di [00INDEX.md](./00INDEX.md).
 
 ## Membuka File: `open()` dan `with`
 

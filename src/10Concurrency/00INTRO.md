@@ -99,7 +99,7 @@ Aturan praktis:
 
 ## Operator `@` dan Decorator
 
-Materi ini akan sering memakai decorator seperti `@app.route` atau `@asyncio.coroutine` (lama). Dasar-dasarnya dibahas di [Decorators](../01Data&Algoritm/Next/04Decorators.md) dan [Context Manager](../08ContextManager/ContextManager.md).
+Materi ini akan sering memakai decorator seperti `@app.route` atau `@asyncio.coroutine` (lama). Dasar-dasarnya dibahas di [Decorators](../01Data&Algorithm/Next/04Decorators.md) dan [Context Manager](../08ContextManager/ContextManager.md).
 
 ## Isi Folder Ini
 

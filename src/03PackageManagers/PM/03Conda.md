@@ -186,6 +186,8 @@ Jika conda tidak dipakai lagi, `conda deactivate` atau hapus lingkungannya.
 * **Lupa menjalankan `conda init` setelah memasang** → `conda activate` tidak berfungsi di shell. Ikuti petunjuk installer.
 * **Menghapus isi folder `envs/` secara manual** → catatan conda jadi tidak cocok. Pakai `conda env remove`.
 
+Contoh environment.yml ada di [example/03Conda/](./example/03Conda/).
+
 ---
 
 <div align="center">

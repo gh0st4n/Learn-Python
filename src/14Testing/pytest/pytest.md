@@ -4,7 +4,7 @@
 
 pytest juga bisa menjalankan test bergaya `unittest`, dan memiliki ekosistem plugin yang besar (coverage, parallel, dsb.).
 
-Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [INDEX.md](../INDEX.md).
+Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa pytest?
 

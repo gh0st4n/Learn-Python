@@ -171,6 +171,8 @@ Kombinasi umum: `pyenv` untuk versi Python, `virtualenv`/`venv` untuk isolasi pa
 * **Lupa `pip freeze > requirements.txt`** → orang lain tidak tahu paket apa yang dibutuhkan.
 * **Menjalankan `requirements.txt` berisi path lokal** → baris seperti `-e .` atau path absolut bisa gagal di komputer lain.
 
+Contoh pembuatan venv ada di [example/virtualenv/](./example/virtualenv/).
+
 ---
 
 <div align="center">

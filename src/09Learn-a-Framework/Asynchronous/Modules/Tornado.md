@@ -4,7 +4,7 @@
 
 Tornado dirancang untuk banyak koneksi sekaligus. Sejak versi 6, Tornado berjalan di atas `asyncio`, jadi `async`/`await` bisa langsung dipakai di handler.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [Tornado.py](./Tornado.py). Materi sinkron dan asinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [Tornado.py](./Tornado.py). Materi sinkron dan asinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang Tornado
 

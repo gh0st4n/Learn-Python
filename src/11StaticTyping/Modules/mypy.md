@@ -4,7 +4,7 @@
 
 mypy tidak mengubah cara Python bekerja. Program tetap jalan seperti biasa; mypy hanya memberi laporan error tipe.
 
-Contoh kode pendamping ada di [mypy.py](./mypy.py). Daftar isi Static Typing ada di [INDEX.md](../INDEX.md).
+Contoh kode pendamping ada di [mypy.py](./mypy.py). Daftar isi Static Typing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa mypy?
 

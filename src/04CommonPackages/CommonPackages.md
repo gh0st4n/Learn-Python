@@ -195,6 +195,8 @@ print("rata-rata:", data["nilai"].mean())
 * **Memakai package berat untuk tugas ringan** → `pandas` berlebihan untuk file CSV 10 baris; `csv` bawaan cukup.
 * **Menyalin kode tanpa membaca dokumentasi** → API package bisa berubah antar versi.
 
+Contoh kode pendamping ada di [CommonPackages.py](./CommonPackages.py).
+
 ---
 
 <div align="center">

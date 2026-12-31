@@ -304,6 +304,8 @@ jobs:
 | `[tool.ruff]` | Konfigurasi di `pyproject.toml` |
 | `# noqa: KODE` | Abaikan aturan tertentu |
 
+Contoh konfigurasi ada di [example/ruff/](./example/ruff/).
+
 ---
 
 <div align="center">

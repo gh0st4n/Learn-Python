@@ -357,6 +357,8 @@ Opsi `-W` membuat peringatan (*warning*) dianggap error. Ini berguna agar tautan
 | `sphinx.ext.napoleon` | Dukung docstring gaya Google/NumPy |
 | `myst-parser` | Dukungan Markdown |
 
+Contoh proyek Sphinx ada di [example/](./example/).
+
 ---
 
 <div align="center">

@@ -4,7 +4,7 @@
 
 Flask kecil, mudah dipelajari, dan cocok untuk situs sederhana, prototipe, serta belajar cara kerja web.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [Flask.py](./Flask.py). Materi lain ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [Flask.py](./Flask.py). Materi lain ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang Flask
 

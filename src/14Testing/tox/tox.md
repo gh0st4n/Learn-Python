@@ -4,7 +4,7 @@
 
 tox juga dipakai untuk menjalankan tugas lain seperti lint, build dokumen, atau coverage, dengan satu konfigurasi.
 
-Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [INDEX.md](../INDEX.md).
+Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa tox?
 

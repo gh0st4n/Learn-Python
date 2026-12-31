@@ -4,7 +4,7 @@
 
 Pyre membaca anotasi tipe yang sama dengan `mypy`. Bedanya ada di cara kerja (daemon, query) dan komentar khusus seperti `# pyre-strict`.
 
-Contoh kode pendamping ada di [pyre.py](./pyre.py). Daftar isi Static Typing ada di [INDEX.md](../INDEX.md).
+Contoh kode pendamping ada di [pyre.py](./pyre.py). Daftar isi Static Typing ada di [00INDEX.md](../00INDEX.md).
 
 > Meta sekarang juga mengembangkan **Pyrefly**, checker tipe baru berbasis Rust. Pyre tetap dipakai di banyak proyek, tetapi untuk proyek baru pertimbangkan `mypy`, `pyright`, atau `pyrefly`.
 

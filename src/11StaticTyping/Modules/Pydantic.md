@@ -4,7 +4,7 @@
 
 Berbeda dengan `mypy` yang memeriksa sebelum program jalan, Pydantic memeriksa data **ketika program berjalan**. Cocok untuk data dari luar seperti request API, file JSON, form, atau variabel lingkungan.
 
-Contoh kode pendamping ada di [Pydantic.py](./Pydantic.py). Daftar isi Static Typing ada di [INDEX.md](../INDEX.md).
+Contoh kode pendamping ada di [Pydantic.py](./Pydantic.py). Daftar isi Static Typing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa Pydantic?
 

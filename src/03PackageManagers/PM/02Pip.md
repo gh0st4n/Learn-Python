@@ -193,6 +193,8 @@ Daftar package terpasang juga bisa dilihat dari pip di lingkungan yang sedang ak
 * **Memasang package dengan `sudo pip`** → merusak Python sistem. Pasang di venv.
 * **Tidak mencatat dependensi** → proyek gagal di komputer lain. Simpan ke `requirements.txt`.
 
+Contoh requirements.txt ada di [example/02Pip/](./example/02Pip/).
+
 ---
 
 <div align="center">

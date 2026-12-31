@@ -4,7 +4,7 @@
 
 Dengan gevent, kode yang ditulis dengan gaya **sinkron** (memakai `time.sleep`, `requests`, `socket`) bisa berjalan **bergantian tanpa saling memblokir**. Caranya lewat **monkey patching**: gevent menukar modul standar dengan versi non-blocking.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [gevent.py](./gevent.py). Materi sinkron dan asinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [gevent.py](./gevent.py). Materi sinkron dan asinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang gevent
 

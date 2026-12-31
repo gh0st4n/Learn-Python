@@ -4,7 +4,7 @@
 
 FastAPI sering dipakai untuk backend API, microservice, dan melayani model machine learning.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [FastAPI.py](./FastAPI.py). Materi lain ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [FastAPI.py](./FastAPI.py). Materi lain ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang FastAPI
 

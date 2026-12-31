@@ -29,8 +29,11 @@ Urutan materi di folder ini mengikuti [roadmap.sh/python](https://roadmap.sh/pyt
 ## 05. Environments
 
 * [Pipenv](./Environments/Pipenv.md) — Virtualenv dan dependensi dalam satu alur: `Pipfile`, `Pipfile.lock`, dev/prod, dan `.env`.
+  * Contoh: [Environments/example/Pipenv/](./Environments/example/Pipenv/).
 * [pyenv](./Environments/pyenv.md) — Manajemen beberapa versi Python: instalasi, `global`/`local`/`shell`, shim, dan `.python-version`.
+  * Contoh: [Environments/example/pyenv/](./Environments/example/pyenv/).
 * [virtualenv](./Environments/virtualenv.md) — Virtual environment tradisional: membuat, mengaktifkan, `requirements.txt`, dan perbandingan dengan `venv`.
+  * Contoh: [Environments/example/virtualenv/](./Environments/example/virtualenv/).
 
 ## Cara Memakai Daftar Ini
 

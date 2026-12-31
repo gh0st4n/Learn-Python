@@ -180,6 +180,8 @@ Kombinasi umum: **pyenv** untuk versi Python, lalu **venv** atau **Pipenv** untu
 * **`pyenv uninstall` versi yang sedang dipakai** → ganti dulu `global`/`local` ke versi lain.
 * **Menjalankan `pyenv` lewat `sudo`** → jangan. pyenv harus berjalan sebagai user biasa agar file di `~/.pyenv` tetap milik Anda.
 
+Contoh `.python-version` ada di [example/pyenv/](./example/pyenv/).
+
 ---
 
 <div align="center">

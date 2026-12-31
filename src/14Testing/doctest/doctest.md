@@ -4,7 +4,7 @@
 
 doctest membaca docstring, menjalankan contoh, lalu membandingkan output-nya. Jika cocok, test lulus; jika beda, doctest melaporkan kegagalan beserta baris dan isi yang diharapkan.
 
-Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [INDEX.md](../INDEX.md).
+Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa doctest?
 

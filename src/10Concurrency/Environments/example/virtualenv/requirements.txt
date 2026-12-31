@@ -1,0 +1,2 @@
+# Contoh requirements.txt untuk virtualenv/venv
+requests==2.32.0

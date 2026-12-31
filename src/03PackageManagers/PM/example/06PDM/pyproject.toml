@@ -1,0 +1,9 @@
+[project]
+name = "contoh-pdm"
+version = "0.1.0"
+description = "Contoh proyek PDM"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pdm]
+distribution = false

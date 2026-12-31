@@ -4,7 +4,7 @@
 
 Di Python, alat bawaannya adalah `unittest` dan `doctest`. Alat paling populer di komunitas adalah `pytest`. Untuk menjalankan test di banyak versi Python, ada `tox`.
 
-Materi ini bagian dari [Testing](./INDEX.md). Daftar materi lain ada di [README.md](../../README.md).
+Materi ini bagian dari [Testing](./00INDEX.md). Daftar materi lain ada di [README.md](../../README.md).
 
 ## Kenapa Testing Penting?
 
@@ -352,6 +352,8 @@ Coverage tinggi bukan jaminan kode bebas bug, tetapi coverage rendah menandakan 
 | `pytest-cov` | Pihak ketiga | Laporan coverage |
 
 Langkah awal yang baik: tulis fungsi kecil, buat test `assert`, lalu jalankan. Tambah kasus batas dan kasus error. Setelah terbiasa, lanjut ke `pytest`, fixture, dan otomatisasi di CI.
+
+Contoh kode pendamping ada di [Testing.py](./Testing.py).
 
 ---
 

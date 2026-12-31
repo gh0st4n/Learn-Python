@@ -4,7 +4,7 @@
 
 Modul ini berguna saat program perlu mengambil banyak file sekaligus: semua `.csv` di folder, semua gambar di subfolder, atau semua file Python dalam proyek.
 
-Contoh kode pendamping ada di [glob.py](./glob.py). Daftar isi ada di [INDEX.md](./INDEX.md).
+Contoh kode pendamping ada di [glob.py](./glob.py). Daftar isi ada di [00INDEX.md](./00INDEX.md).
 
 ## Pola Dasar
 

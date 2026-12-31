@@ -4,7 +4,7 @@
 
 Anotasi tipe dari `typing` tidak mengubah cara Python menjalankan program. Fungsinya memberi petunjuk ke manusia, editor, dan static type checker seperti `mypy`, `pyright`, atau `pyre`.
 
-Contoh kode pendamping ada di [typing.py](./typing.py). Daftar isi Static Typing ada di [INDEX.md](../INDEX.md).
+Contoh kode pendamping ada di [typing.py](./typing.py). Daftar isi Static Typing ada di [00INDEX.md](../00INDEX.md).
 
 > Sejak Python 3.9 dan 3.10, banyak tipe dari `typing` bisa ditulis langsung: `list[int]`, `dict[str, int]`, `int | str`, `str | None`. Modul `typing` tetap dipakai untuk `Any`, `Callable`, `Protocol`, `TypedDict`, `Literal`, `TypeVar`, dan lainnya.
 

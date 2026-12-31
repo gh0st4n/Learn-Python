@@ -251,6 +251,8 @@ poetry run python proyek_saya/main.py
 * **Mengubah dependensi di `pyproject.toml` tanpa `poetry lock`** → lock tidak sinkron, `poetry install` memberi peringatan.
 * **Memakai Poetry dan uv sekaligus di satu proyek** → dua file lock (`.lock` dan `uv.lock`) saling bertentangan. Pilih satu.
 
+Contoh proyek Poetry ada di [example/05Poetry/](./example/05Poetry/).
+
 ---
 
 <div align="center">

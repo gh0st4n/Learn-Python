@@ -261,6 +261,8 @@ Pakai `--check` agar CI tidak mengubah file. Job gagal jika ada file yang belum 
 | `# fmt: off` / `# fmt: on` | Matikan sementara |
 | `[tool.black]` | Konfigurasi di `pyproject.toml` |
 
+Contoh konfigurasi ada di [example/black/](./example/black/).
+
 ---
 
 <div align="center">

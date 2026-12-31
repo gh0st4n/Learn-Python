@@ -213,6 +213,8 @@ Pipenv tetap dipakai di banyak proyek. Untuk proyek baru, pertimbangkan `uv` ata
 * **Commit `.env` berisi rahasia** → tambahkan `.env` ke `.gitignore`.
 * **`pipenv check` gagal karena jaringan** → perintah ini memanggil layanan eksternal (PyUp/Safety), bukan hanya cek lokal.
 
+Contoh Pipfile ada di [example/Pipenv/](./example/Pipenv/).
+
 ---
 
 <div align="center">

@@ -4,7 +4,7 @@
 
 Slogannya: *start small, finish big, stay finished*. Pyramid tidak memaksa struktur tertentu; semua komponen dirakit lewat **Configurator**.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [Pyramid.py](./Pyramid.py). Materi sinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [Pyramid.py](./Pyramid.py). Materi sinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang Pyramid
 

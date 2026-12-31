@@ -121,7 +121,7 @@ Folder `.venv` jangan masuk git. Tambahkan ke `.gitignore`.
 | **Poetry** | Manajemen dependensi + build | Proyek yang akan dibagikan/dipublikasikan |
 | **PDM** | Package manager modern (PEP 582) | Ingin struktur `__pypackages__` / pendekatan modern |
 
-Detail tiap alat ada di folder [PM](./PM/01PyPI.md): [PyPI](./PM/01PyPI.md), [pip](./PM/02Pip.md), [Conda](./PM/03Conda.md), [uv](./PM/04uv.md), [Poetry](./PM/05Poetry.md), dan [PDM](./PM/07pdm.md).
+Detail tiap alat ada di folder [PM](./PM/01PyPI.md): [PyPI](./PM/01PyPI.md), [pip](./PM/02Pip.md), [Conda](./PM/03Conda.md), [uv](./PM/04uv.md), [Poetry](./PM/05Poetry.md), dan [PDM](./PM/06PDM.md).
 
 ### Contoh cepat
 
@@ -190,6 +190,8 @@ Tidak ada yang wajib. Mulai saja dengan **pip + venv**. Pindah ke alat lain saat
 * **Lupa commit lock file / `requirements.txt`** → komputer lain memasang versi berbeda.
 * **Memakai `pip` untuk upgrade Python sistem** → bisa merusak alat sistem, terutama di Linux. Upgrade di dalam venv.
 * **Mengira `pip` dan `conda` sama** → conda mengelola lingkungan lintas bahasa; jangan dicampur di satu lingkungan.
+
+Contoh proyek minimal ada di [example/PackageManager/](./example/PackageManager/).
 
 ---
 

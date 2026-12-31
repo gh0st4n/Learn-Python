@@ -258,6 +258,8 @@ jobs:
 | `[tool.yapf]` | Konfigurasi di `pyproject.toml` |
 | `# yapf: disable` / `enable` | Matikan sementara |
 
+Contoh konfigurasi ada di [example/yapf/](./example/yapf/).
+
 ---
 
 <div align="center">

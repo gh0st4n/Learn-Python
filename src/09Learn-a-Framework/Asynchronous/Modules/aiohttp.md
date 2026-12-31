@@ -7,7 +7,7 @@
 
 aiohttp memakai `asyncio` dan coroutine (`async def`). Cocok untuk aplikasi yang banyak menunggu I/O: mengambil banyak URL, memanggil banyak API, atau melayani banyak koneksi sekaligus.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [aiohttp.py](./aiohttp.py). Materi sinkron dan asinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [aiohttp.py](./aiohttp.py). Materi sinkron dan asinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang aiohttp
 

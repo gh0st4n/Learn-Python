@@ -4,7 +4,7 @@
 
 Karena bawaan Python, unittest tidak perlu dipasang. unittest cocok untuk proyek yang ingin meminimalkan dependensi pihak ketiga.
 
-Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [INDEX.md](../INDEX.md).
+Contoh penggunaan ada di folder [example/](./example). Daftar isi Testing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa unittest?
 

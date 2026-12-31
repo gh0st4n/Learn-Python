@@ -1,0 +1,9 @@
+[project]
+name = "contoh-uv"
+version = "0.1.0"
+description = "Contoh proyek uv"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = []

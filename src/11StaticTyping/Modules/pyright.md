@@ -4,7 +4,7 @@
 
 Pyright juga berperan sebagai **language server**: ia berkomunikasi dengan editor lewat **LSP** (*Language Server Protocol*) untuk memberi autocomplete, tanda error, dan definisi. Di VS Code, Pyright dipakai lewat ekstensi **Pylance**.
 
-Contoh kode pendamping ada di [pyright.py](./pyright.py). Daftar isi Static Typing ada di [INDEX.md](../INDEX.md).
+Contoh kode pendamping ada di [pyright.py](./pyright.py). Daftar isi Static Typing ada di [00INDEX.md](../00INDEX.md).
 
 ## Kenapa Pyright?
 

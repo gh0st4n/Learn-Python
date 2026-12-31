@@ -4,7 +4,7 @@
 
 Sanic mirip Flask (decorator route sederhana), tetapi berjalan di atas `uvloop` (event loop cepat) dan mendukung fitur modern seperti Blueprint, middleware, WebSocket, response streaming, dan server file statis bawaan.
 
-Contoh lengkap yang bisa langsung dijalankan ada di [Sanic.py](./Sanic.py). Materi sinkron dan asinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [Sanic.py](./Sanic.py). Materi sinkron dan asinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang Sanic
 

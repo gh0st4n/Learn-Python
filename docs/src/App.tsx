@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { findDoc, neighbours, sections } from "./content";
-import { renderCode, renderMarkdown } from "./markdown";
+import { highlightCode, renderCode, renderMarkdown } from "./markdown";
 
 function useHashRoute(): string {
   const [route, setRoute] = useState(() =>
@@ -115,10 +115,29 @@ function Home() {
 
 function DocPage({ id }: { id: string }) {
   const doc = findDoc(id);
+  const docRef = useRef<HTMLDivElement>(null);
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     setCopied(false);
+  }, [id]);
+
+  useEffect(() => {
+    const container = docRef.current;
+    if (!container) return;
+    const handler = (event: MouseEvent) => {
+      const target = (event.target as HTMLElement).closest(
+        "a.anchor-link",
+      ) as HTMLAnchorElement | null;
+      if (!target) return;
+      event.preventDefault();
+      const anchor = target.dataset.anchor;
+      if (!anchor) return;
+      const el = document.getElementById(anchor);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    container.addEventListener("click", handler);
+    return () => container.removeEventListener("click", handler);
   }, [id]);
 
   if (!doc) {
@@ -133,7 +152,7 @@ function DocPage({ id }: { id: string }) {
     );
   }
 
-  const html = doc.markdown ? renderMarkdown(doc.markdown) : "";
+  const html = doc.markdown ? renderMarkdown(doc.markdown, doc.id) : "";
   const { prev, next } = neighbours(doc);
   const section = sections.find((s) => s.id === doc.id.split("/")[0]);
 
@@ -154,7 +173,32 @@ function DocPage({ id }: { id: string }) {
       </div>
 
       {html ? (
-        <div className="doc" dangerouslySetInnerHTML={{ __html: html }} />
+        <div
+          className="doc"
+          ref={docRef}
+          dangerouslySetInnerHTML={{ __html: html }}
+        />
+      ) : (
+        <div className="doc" ref={docRef} />
+      )}
+
+      {doc.examples && doc.examples.length > 0 ? (
+        <section className="examples">
+          <h2>File contoh</h2>
+          {doc.examples.map((ex) => (
+            <div key={ex.name} className="example-file">
+              <div className="file-name">{ex.name}</div>
+              <pre>
+                <code
+                  className={`hljs language-${ex.language}`}
+                  dangerouslySetInnerHTML={{
+                    __html: highlightCode(ex.content, ex.language),
+                  }}
+                />
+              </pre>
+            </div>
+          ))}
+        </section>
       ) : null}
 
       {doc.code ? (

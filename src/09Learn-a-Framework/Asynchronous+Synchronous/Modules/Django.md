@@ -4,7 +4,7 @@
 
 Django dikelola oleh Django Software Foundation. Karena lengkap, Django sering disebut *"batteries included"* (baterai sudah termasuk).
 
-Contoh lengkap yang bisa langsung dijalankan ada di [Django.py](./Django.py). Materi sinkron dan asinkron ada di [../INDEX.md](../INDEX.md).
+Contoh lengkap yang bisa langsung dijalankan ada di [Django.py](./Django.py). Materi sinkron dan asinkron ada di [../00INDEX.md](../00INDEX.md).
 
 ## Memasang Django
 

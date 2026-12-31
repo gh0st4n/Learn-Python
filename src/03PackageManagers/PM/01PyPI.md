@@ -178,6 +178,8 @@ Package di TestPyPI kadang dihapus, jadi jangan dijadikan sumber dependensi utam
 * **Mengira package populer pasti aman** → package bisa terkena supply chain attack. Kunci versi dan periksa sebelum upgrade.
 * **Mengira nama package di PyPI bisa dihapus lalu dipakai orang lain** → nama yang pernah dipakai bisa diambil alih. Pilih nama yang jelas.
 
+Contoh paket minimal ada di [example/01PyPI/](./example/01PyPI/).
+
 ---
 
 <div align="center">

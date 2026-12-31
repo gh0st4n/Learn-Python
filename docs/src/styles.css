@@ -351,3 +351,68 @@ a:hover {
 .hljs-strong {
   font-weight: bold;
 }
+
+/* ---------- file contoh di folder example/ ---------- */
+
+.examples {
+  margin-top: 36px;
+}
+
+.examples h2 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.example-file {
+  margin-bottom: 20px;
+}
+
+.example-file .file-name {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin-bottom: 6px;
+}
+
+.example-file pre {
+  margin: 0;
+}
+
+/* ---------- layar sangat kecil (~380px) ---------- */
+
+@media (max-width: 420px) {
+  .content {
+    padding: 16px 12px 40px;
+  }
+
+  .sidebar {
+    padding: 16px 12px 20px;
+  }
+
+  .brand h1 {
+    font-size: 1.15rem;
+  }
+
+  .doc h1 {
+    font-size: 1.5rem;
+  }
+
+  .doc table {
+    font-size: 0.82rem;
+  }
+
+  .doc pre,
+  .example-file pre {
+    font-size: 0.82rem;
+    padding: 10px 12px;
+  }
+
+  .search {
+    font-size: 0.85rem;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
