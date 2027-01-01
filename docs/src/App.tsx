@@ -1,5 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { findDoc, neighbours, sections } from "./content";
+import { useEffect, useRef, useState } from "react";
+import { findDoc, sections } from "./content";
+import Roadmap from "./Roadmap";
+import { stages, path } from "./roadmap";
 import { highlightCode, renderCode, renderMarkdown } from "./markdown";
 
 function useHashRoute(): string {
@@ -19,101 +21,44 @@ function useHashRoute(): string {
   return route;
 }
 
-function Sidebar({
-  query,
-  setQuery,
-  activeId,
-}: {
+function Sidebar({ query, setQuery, activeId, done }: {
   query: string;
   setQuery: (value: string) => void;
   activeId: string | null;
+  done: Set<string>;
 }) {
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return sections
-      .map((section) => ({
-        ...section,
-        docs: q
-          ? section.docs.filter(
-              (d) =>
-                d.title.toLowerCase().includes(q) ||
-                d.id.toLowerCase().includes(q),
-            )
-          : section.docs,
-      }))
-      .filter((section) => section.docs.length > 0);
-  }, [query]);
-
+  const q = query.trim().toLowerCase();
   return (
     <aside className="sidebar">
       <a className="brand" href="#/">
         <h1>Learn Python</h1>
-        <p>Catatan belajar dari folder src</p>
+        <p>Kembali ke learning path</p>
       </a>
-
-      <input
-        className="search"
-        type="search"
-        placeholder="Cari materi..."
-        value={query}
-        onChange={(event) => setQuery(event.target.value)}
-        aria-label="Cari materi"
-      />
-
-      {filtered.map((section) => (
-        <div key={section.id}>
-          <div className="section-title">{section.title}</div>
-          <ul className="nav-list">
-            {section.docs.map((doc) => (
-              <li key={doc.id}>
-                <a
-                  href={`#/${doc.id}`}
-                  className={doc.id === activeId ? "active" : undefined}
-                >
-                  {doc.title}
-                  {doc.code ? <span className="code-badge">.py</span> : null}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-
-      {filtered.length === 0 ? (
-        <p style={{ color: "var(--muted)", fontSize: "0.9rem" }}>
-          Tidak ada materi yang cocok.
-        </p>
-      ) : null}
+      <input className="search" type="search" placeholder="Cari materi..." value={query}
+        onChange={(e) => setQuery(e.target.value)} aria-label="Cari materi" />
+      {stages.map((stage) => {
+        const all = [[stage.title, stage.id], ...stage.groups.flatMap((g) => g.nodes)];
+        const shown = all.filter(([label, id]) => `${label} ${id}`.toLowerCase().includes(q));
+        if (!shown.length) return null;
+        const here = all.some(([, id]) => id === activeId);
+        return (
+          <details key={`${stage.id}-${here}-${q !== ""}`} open={here || q !== ""}>
+            <summary>{stage.title}</summary>
+            <ul className="nav-list">
+              {shown.map(([label, id]) => (
+                <li key={id}>
+                  <a href={`#/${id}`} className={id === activeId ? "active" : done.has(id) ? "done" : undefined}>{label}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        );
+      })}
     </aside>
   );
 }
 
-function Home() {
-  return (
-    <div className="home">
-      <h1>Learn Python</h1>
-      <p>
-        Situs ini menampilkan semua catatan dari folder <code>src</code> di
-        repo ini. Setiap halaman punya contoh kode Python bila tersedia.
-      </p>
-
-      {sections.map((section) => (
-        <div key={section.id}>
-          <h2>{section.title}</h2>
-          <ul className="home-list">
-            {section.docs.map((doc) => (
-              <li key={doc.id}>
-                <a href={`#/${doc.id}`}>{doc.title}</a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-function DocPage({ id }: { id: string }) {
+function DocPage({ id, done, toggle }: { id: string; done: Set<string>; toggle: (id: string) => void }) {
   const doc = findDoc(id);
   const docRef = useRef<HTMLDivElement>(null);
   const [copied, setCopied] = useState(false);
@@ -153,7 +98,9 @@ function DocPage({ id }: { id: string }) {
   }
 
   const html = doc.markdown ? renderMarkdown(doc.markdown, doc.id) : "";
-  const { prev, next } = neighbours(doc);
+  const at = path.findIndex(([, p]) => p === doc.id);
+  const prev = at > 0 ? path[at - 1] : null;
+  const next = at >= 0 ? path[at + 1] ?? null : null;
   const section = sections.find((s) => s.id === doc.id.split("/")[0]);
 
   async function copyCode() {
@@ -219,12 +166,18 @@ function DocPage({ id }: { id: string }) {
         </section>
       ) : null}
 
+      {at >= 0 ? (
+        <button type="button" className="copy-btn" aria-pressed={done.has(doc.id)} onClick={() => toggle(doc.id)}>
+          {done.has(doc.id) ? "Batalkan tanda selesai" : "Tandai selesai"}
+        </button>
+      ) : null}
+
       <nav className="doc-nav" aria-label="Navigasi materi">
         <span>
-          {prev ? <a href={`#/${prev.id}`}>← {prev.title}</a> : null}
+          {prev ? <a href={`#/${prev[1]}`}>← {prev[0]}</a> : null}
         </span>
         <span>
-          {next ? <a href={`#/${next.id}`}>{next.title} →</a> : null}
+          {next ? <a href={`#/${next[1]}`}>{next[0]} →</a> : null}
         </span>
       </nav>
     </article>
@@ -235,6 +188,23 @@ export default function App() {
   const route = useHashRoute();
   const [query, setQuery] = useState("");
   const activeId = route && findDoc(route) ? route : null;
+  const [done, setDone] = useState<Set<string>>(() => {
+    try {
+      return new Set<string>(JSON.parse(localStorage.getItem("learn-python-done") ?? "[]"));
+    } catch {
+      return new Set<string>();
+    }
+  });
+  const toggle = (id: string) => {
+    const next = new Set(done);
+    if (!next.delete(id)) next.add(id);
+    setDone(next);
+    try {
+      localStorage.setItem("learn-python-done", JSON.stringify([...next]));
+    } catch {
+      /* penyimpanan diblokir: progres hanya untuk sesi ini */
+    }
+  };
 
   useEffect(() => {
     const doc = activeId ? findDoc(activeId) : undefined;
@@ -242,10 +212,10 @@ export default function App() {
   }, [activeId]);
 
   return (
-    <div className="layout">
-      <Sidebar query={query} setQuery={setQuery} activeId={activeId} />
+    <div className={route ? "layout" : "layout home-layout"}>
+      {route ? <Sidebar query={query} setQuery={setQuery} activeId={activeId} done={done} /> : null}
       <main className="content">
-        {route ? <DocPage id={route} /> : <Home />}
+        {route ? <DocPage id={route} done={done} toggle={toggle} /> : <Roadmap done={done} />}
         <footer className="footer">
           Sumber: folder <code>src</code> di repo Learn-Python ·{" "}
           <a href="https://github.com/gh0st4n/Learn-Python">GitHub</a>

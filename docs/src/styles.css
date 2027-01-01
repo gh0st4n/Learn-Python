@@ -416,3 +416,29 @@ html,
 body {
   overflow-x: hidden;
 }
+
+/* ---------- learning path ---------- */
+.layout.home-layout { display: block; }
+.roadmap { text-align: center; }
+.roadmap progress { width: min(320px, 100%); accent-color: #f2d94e; }
+.roadmap ol { list-style: none; padding: 0; margin: 32px 0 0; position: relative; }
+.roadmap ol::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; border-left: 3px solid var(--accent); }
+.stage { display: grid; grid-template-columns: 1fr 240px 1fr; column-gap: 40px; align-items: center; margin-bottom: 36px; position: relative; }
+.topic, .sub { display: block; border: 2px solid #000; border-radius: 6px; color: #14120a; font-weight: 600; padding: 8px 12px; }
+.topic { grid-column: 2; grid-row: 1; background: #f2d94e; }
+.branch { grid-column: 3; grid-row: 1; position: relative; text-align: left; }
+.stage:nth-child(even) .branch { grid-column: 1; }
+.branch::before { content: ""; position: absolute; top: 50%; right: 100%; width: 40px; border-top: 3px dotted var(--accent); }
+.stage:nth-child(even) .branch::before { right: auto; left: 100%; }
+.group { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; border: 1px solid var(--border); border-radius: 8px; margin: 6px 0; background: var(--panel); }
+.group span { width: 100%; color: var(--muted); font-size: 0.8rem; }
+.sub { background: #f3e2b3; font-size: 0.86rem; padding: 4px 10px; flex: 1 0 auto; text-align: center; }
+.topic.done, .sub.done { background: #8b929a; text-decoration: line-through; }
+.topic:focus-visible, .sub:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sidebar summary { cursor: pointer; padding: 6px 4px; font-weight: 600; }
+.sidebar .done { color: var(--muted); text-decoration: line-through; }
+@media (max-width: 760px) {
+  .roadmap ol::before { left: 10px; }
+  .stage { display: block; padding-left: 30px; text-align: left; }
+  .branch::before { display: none; }
+}
